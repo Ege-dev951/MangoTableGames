@@ -1,0 +1,20 @@
+name: MangoTableGames
+version: '${project.version}'
+main: com.mangovanilla.tablegames.MangoTableGames
+api-version: '1.21'
+description: UNO and Chess tables for Mango Vanilla
+authors: [MangoVanilla]
+
+commands:
+  tablegames:
+    description: Manage and play at table games
+    usage: /<command> help
+    aliases: [tg, tables]
+
+permissions:
+  mangotablegames.admin:
+    description: Create, remove and reload tables
+    default: op
+  mangotablegames.play:
+    description: Sit at tables and play
+    default: true

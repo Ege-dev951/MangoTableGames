@@ -1,0 +1,11 @@
+# MangoTableGames configuration
+seat:
+  # Height of the seat point above the floor (blocks).
+  # If players sit too high or too low, change this and run /tablegames reload.
+  height: 0.6
+  # Distance from the table center to the center of each chair.
+  chair-distance: 1.5
+
+hologram:
+  # Height of the floating hologram above the floor.
+  height: 2.0
